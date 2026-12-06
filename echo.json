@@ -1,0 +1,8 @@
+{
+  "title": "Echo input",
+  "description": "Read one line and print it unchanged.",
+  "cases": [
+    {"input": "hello\n", "expected": "hello\n"},
+    {"input": "OpenStudy\n", "expected": "OpenStudy\n"}
+  ]
+}
